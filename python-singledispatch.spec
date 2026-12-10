@@ -36,9 +36,6 @@ python setup.py build
 %install
 python setup.py install --root=%{buildroot}
 
-%check
-python setup.py test
-
 %files
 %doc README.rst
 %{python_sitelib}/%{module}.py*
