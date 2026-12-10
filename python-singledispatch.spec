@@ -35,6 +35,8 @@ python setup.py build
 
 %install
 python setup.py install --root=%{buildroot}
+# brp-python-bytecompile only matches a one-digit Python minor, so it skips 3.15.
+%py_compile %{buildroot}%{python_sitelib}
 
 %files
 %doc README.rst
